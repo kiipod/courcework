@@ -1,0 +1,581 @@
+{
+  "date": "2026-12-01",
+  "branch": "plan/06-02-v3-critical-review",
+  "scope": "Read-only structural and arithmetic verification; no desktop Word/Excel or new pagination",
+  "input_sha256": {
+    "AGENTS.md": "2ce31b364de1faf8b14c672d07e9d880ffae42a622929f766c4174079a3e5dce",
+    "CONCEPT.md": "206d5889f94e6df4bd1ff6281f65feb2d508a71b6769c53d3e3754f586255720",
+    "FEEDBACK_V2.md": "47e2e31ea9f62b32cd916241b5b4b8bb84274ea9a71c2ffc2d4c0dad58a91922",
+    "PLAN.md": "afce396eeef83aab5e0fc96b1c5d88ce2a3206138944542a6c344e9e01df0623",
+    "README.md": "cfcd6e35272d6e160fe8876e7661e300befe783725e651f8ae6e9f5cb2c75c57",
+    "REQUIREMENTS.md": "f85ac68c65342b0395fac2cd459d7b908b79e7043d91104b3633a9fa482d0e0a",
+    "REVIEW_V3.md": "750ecc8d82e64847ff4297cf4d8efaa84086b3765d404d45a1d4c3bcada1ec42",
+    "STRUCTURE.md": "3ae47eafbe132bdec2701d890cc1493c39356de467ac3e0c5501a04f2a4d9434",
+    "appendices/01-comparison.md": "8d648b50631e70cbebefeb87a551992ed5d03d4c5bc7671cfebd606f556384d2",
+    "appendices/README.md": "8b024b534595573f9ebb5553ffbc0b3e0643d420de98c0122854b075fb44ea63",
+    "appendices/v2/01-comparison.md": "d5ea7dbc4cdaf543e6f2c6a1495a482108badbaaf811ad8ede784a257e7031b8",
+    "appendices/v2/02-interpretation.md": "67b29a4068bd2e0946ca7d435ed515edf847ed8c2ef097e2bb89eab8d72ead8b",
+    "chapters/00-introduction.md": "4363f991594b222e16d1ce77f89177156c469aa263273b38dfe307c8b9af866f",
+    "chapters/01-theoretical.md": "abe05e749a7b1cc6516511b7e52cf2d5a1a1ad0655a5e17a313b0c96788aec9f",
+    "chapters/02-empirical.md": "1a4922fb62c28a95aa1c4c26967abc6d8cc0a4b91c07f6f5976cd6e038ab56f9",
+    "chapters/03-conclusion.md": "b9f1d722c6bb184730da428e350a52bdd206178ca85a5013c25ff721c1fd8be8",
+    "chapters/04-bibliography.md": "c85a8ee8c2fd97c89bd74c01be2b91bd29564d2fa816158233614a251cf6f2e5",
+    "chapters/abstract.md": "e1300dda7f228d5cf902f4d4521d4d89e3515765ba01c72edf8288e7c235ed64",
+    "chapters/glossary.md": "7a6f8d15d497fe5ae078fea0127701151c05732e0e10c226a704ad5ed011dc88",
+    "chapters/title-page.md": "fd3bf17e4346ebab5cedd307cdae81d0ae60024f3c30ea8ced1c473c6d4b429c",
+    "chapters/v2/00-introduction.md": "58ab19b606e4023a20c5be8286de4c505c670b64d51e83c3d00683a464a40627",
+    "chapters/v2/01-theoretical.md": "25ce6db6e1596a28222be9dbcebf0beb7eec10593eec4e4b496dac665310aba6",
+    "chapters/v2/02-empirical.md": "1cccde9ee1a0d12af1765bb898102d15394072631618c92d7371b0bf2aedd8e4",
+    "chapters/v2/03-conclusion.md": "f8743e60721cc64fc3ed76df032fe45fbb85300b86aa2d7338a843fba514ecd9",
+    "chapters/v2/04-bibliography.md": "c85a8ee8c2fd97c89bd74c01be2b91bd29564d2fa816158233614a251cf6f2e5",
+    "chapters/v2/abstract.md": "82212321adbeba0559b5c45c9fd67f7101715d119b1e6abc242293858467eeae",
+    "chapters/v2/glossary.md": "54c05c250cdf248f7cd1ef34c0fb3bfb8efa4c76d51915c32a582eed40321cd3",
+    "chapters/v2/title-page.md": "fd3bf17e4346ebab5cedd307cdae81d0ae60024f3c30ea8ced1c473c6d4b429c",
+    "docs/Методичка_по_выполнению_курсовой_работы_6.docx": "3639b5d4fdc2da3074df7d8cc0f04652df8cf6821e6d4f79217a886104f6c86f",
+    "output/README.md": "f3d06adc741f7e4d0b5feffc4b7e4676e2ee846b92e788db384761341607d869",
+    "output/coursework-v2.docx": "32fed8d31e6cd9ebcd7561858ff7ff73088a2eed5acf0ac195b40bd6ea1f549c",
+    "output/coursework.docx": "79d6c6f68533cda60b4894eaeabde0818182be9c0db993f3d54c6483dc7bc79d",
+    "requirements/README.md": "27e72874d493faca41cc5adecb79f554717037334bb8e09f02d1246baf47bc55",
+    "requirements/checklist.md": "45be362438b5b72462e5ad46909d3c18d17e74b8cd913507c4c1da5db91d07d1",
+    "requirements/citation-rules.md": "8538cf0f5208cad6f50b0d56d7800583f2afb7f9b3a8ac8db15ff8b8b4bf6757",
+    "requirements/content-rules.md": "1f9663b113bbbef761f40b2f47679a77ad762c4058ade11050a1204ac117b620",
+    "requirements/formatting-rules.md": "7b14d1bfdf7e335fb0614cc4818a7d9d4db8e9c1c9d651e8b309854b88243eb0",
+    "requirements/methodology/00-title.md": "934fa8fd9769473a816130180690f04bf2f909b8fc0304b960d8fdc13b43dff2",
+    "requirements/methodology/01-section.md": "73e968a6a882b52b45032fdef4bc2e277544be7603000b70574ce67384ed6a78",
+    "requirements/methodology/02-section.md": "a2d721793bc5bdf0ae680afad39e3dc6a7447e7093b481a0d9cac07eebdb170d",
+    "requirements/methodology/03-section.md": "53a141981a384ee523f7b8ebc40c58b0198a0a987ae3e3aabb82a8459b991f3b",
+    "requirements/methodology/04-section.md": "4a8355e4d2399aca86072205d9564831ee1d9ccb45def05c1b1848ee8c7448a9",
+    "requirements/methodology/05-section.md": "bfc76c325797fa0c54dc2519cecda85a1ff11184293db067af9158697a9881e1",
+    "requirements/methodology/06-section.md": "d04b232466da50d90b9298c59904037b8cc8602839ac33a34403a866650fcfe5",
+    "requirements/methodology/07-section.md": "02e82c8ce61cc8cf1638cf2d2d4d2444094e41cebb99e3fa8cc1089f68e6f000",
+    "requirements/methodology/08-section.md": "fc675ec99bf7e0fd5caadcf646ad4ef90d81532702b0aa64cb33c601a0d65899",
+    "requirements/methodology/09-section.md": "8e99280d0e73ab6c0eb8bd76249a60f7023b87b64d505119f440eaf965e72d9b",
+    "requirements/methodology/10-section.md": "8e7cc94c01d9859c89220efc048602115f236925ea24ea1307d33425c8e9f75c",
+    "requirements/methodology/11-section.md": "f0f46a71d5a56918394fc799b762503da83e279d65b77bafde139c31f1bcfa6e",
+    "requirements/methodology/12-section.md": "2beedcc8b72885a46974c52d68fb0734436ce41a29f40100c85ac2492c2f662f",
+    "requirements/methodology/13-section.md": "0c0767a8b6ebb34c13e0a2a2d49d6cf1ff1fe2ba1d8c08ff9ef786015cce850d",
+    "requirements/methodology/14-section.md": "35c79c480e50c910877b2e73a27c6e2f90291524634357d75bcc65f667ca510a",
+    "requirements/methodology/15-section.md": "5d2ed8967cf5ed51546c5895ac42fb7e455c1bae960d7e32c80ecd873274f720",
+    "requirements/methodology/16-section.md": "859aa9072443622e4242aacce1c3e99c4134740420f31e22710025f170943c3a",
+    "requirements/methodology/17-section.md": "2b3ff397233ef21aa31163ced5cccdc16b55304735d5bd675309bdfb712c8b8f",
+    "requirements/methodology/18-section.md": "2d0ac895d14e2159adc6cf9441310be8f5b5eeb02f39c91f77589616cda4f509",
+    "requirements/methodology/README.md": "6c1b6b7571dbadc012df33942e39283d3d148082055889f72c37db469d4cdbb8",
+    "requirements/methodology/appendix-1.md": "18a4cc0eebf3703a98524a38970b1881df78e429ea57393ddcc7541397a13223",
+    "requirements/methodology/appendix-2.1.md": "b13148d2ae01dce2c80eb67a055a7ccb7b0db62b4a0b9e11e26332350b04bb59",
+    "requirements/methodology/appendix-2.md": "74f276a3245b84a000ee7bb2612d467de471f24e12d57df600b2f416f08b3c16",
+    "requirements/methodology/appendix-3.md": "689a91382f441e856b49f667dc22f097e231adbeebbd93ca68004b9f5685b03f",
+    "requirements/methodology/appendix-4.md": "51326b93ffea6e42bece9d2424b997879fcf2ea0491f780c1c147fa989d3f509",
+    "requirements/open-questions.md": "8938403bc1112d7dbfdbf40446502825c6554cab2bfa167171787af70203ebd7",
+    "research/README.md": "979688329fc02f07ba21c483702b33b5f59f02e81bdecea5675b3778e160de92",
+    "research/analysis.md": "bf66e906b3f55a49293ba933aa7e4e6bdf26e2d0753c40236b94333154f3eb7d",
+    "research/antiplagiat-1-1-result.png": "6334e0007e22e61e2f0f0e2dafae3b014f135d90edce35644e82f3e3580bcdb2",
+    "research/antiplagiat-1-1.txt": "250027d7e0dec5f5c20946b33a5625796e79572996f479c4901b6f5621b3c650",
+    "research/antiplagiat.md": "2addb1b115733733cb49baac27a34f23c9d01d793e0ba81bda7f636d716932ef",
+    "research/comparison.xlsx": "f53c49a6c69c848e49aff0277a74dc664e6e77f45f51904e90793a5349ead0b5",
+    "research/data-dictionary.md": "11001f7bae382a8b0632942527a15546b677b5008e677031561cbd2bd90c2957",
+    "research/hypothesis-v2.md": "847ab0a9ac602f3d5cc482efaba1b3da181402a27c908e93c32e829601364c8f",
+    "research/hypothesis.md": "0af99dc8494065aa48a04b82329396212d22791f7c72e8695b6eaca215f8d458",
+    "research/literature-pilot.md": "e791993c3d225016e90a959c15c37b7567fd861afd36996f9b6d4c9f7e42ddae",
+    "research/methods.md": "98a7039ba81f3eeb038b692dc21ce80aadac7f2bc8154e78e4c1afd0eabdb6d7",
+    "research/plagiat-ai-main-text.txt": "e78e74c8ad96e71131cedd04e59675df2f7adee2d74dacb6a4febce442de285b",
+    "research/plagiat-ai-report.md": "c1bd33744479c289fe497c0f9bb7e48273282f2420a0687beb5da34afef776db",
+    "research/plagiat-ai-response.json": "fe732858b81986031da91288ab229af76571c534eababa3d8a9349bcbd97b1fb",
+    "research/plagiat-ai-v2-main-text.txt": "cab6e0b4927129da699b5701d23be38a6a21fcccf979a657988b28d6248bd50a",
+    "research/plagiat-ai-v2-report.md": "32d50985c3e80ddea9a0420961102e5bb236a8ebed098688c972ac1f4b0ec2f2",
+    "research/plagiat-ai-v2-request.json": "50001534f869799b489196371be0260446bb416e73f2fe2681a9d35874d0d1d4",
+    "research/plagiat-ai-v2-response.json": "442ac618da2d9bf5c368f8a086a5374866692a38a7b45338edd65300263e7dc7",
+    "research/protocol.md": "90c64a8365cd76891d538780ad7589273b0a252e49d276fcaeb6c8b8204c9927",
+    "research/raw-data.csv": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "research/revision-v2-checks.json": "2f71886fdc45d67585e5865b2f67d9f8dfd84478236f4b22fcb9d322cd92b1f4",
+    "research/revision-v2.md": "e7b4496644464eeb97c562d7d265a14f91b0f3697a7c1e3bedba7375d6d7a214",
+    "research/text-review.md": "2a9fdfcba1ec416bcbce14b2bd8a279a8658a31d5e38c438df4991a6c5b3cfdd",
+    "scripts/build_coursework.py": "e793e7cb6c4c264a55587b79e5eeb804962f3f8bf5ba8692bd4ce873638098d6",
+    "scripts/build_coursework_v2.py": "5a9d1f2886e31ee38b7f5e2b9786b189ab3b436ed5ae8eb6dd4476b109ad7bbc",
+    "scripts/extract_methodology.py": "cf310da1190a9fd3aee5b265883a151c74a09e529f4b49f6dfbf643b5644cc3c",
+    "scripts/update_word.ps1": "22d3672a03fa2e7e799ff9943ae9ba22a9fbd0d4a355fd5b71a42c3ef5e2a598",
+    "sources/README.md": "7174eda8fef218085472ade2b58b209a97fc89453090c39da8eb3ab45caab113",
+    "sources/bibliography.md": "95d61d195afa6abecc0633cbcffe9f9de1bf8493f66cb4dd30f316358ad18fb5",
+    "sources/search-log.md": "3ae037fba4f95188fdc70d6f5277edc72fe5823606e041e23fd66cef5223bff3"
+  },
+  "historical_hash_comparison": {
+    "chapters/00-introduction.md": true,
+    "chapters/abstract.md": true,
+    "chapters/01-theoretical.md": true,
+    "chapters/title-page.md": true,
+    "chapters/glossary.md": true,
+    "chapters/02-empirical.md": true,
+    "chapters/04-bibliography.md": true,
+    "chapters/03-conclusion.md": true,
+    "appendices/README.md": true,
+    "appendices/01-comparison.md": true,
+    "output/coursework.docx": true,
+    "research/comparison.xlsx": true,
+    "scripts/build_coursework.py": true,
+    "chapters/v2/abstract.md": true,
+    "chapters/v2/glossary.md": true,
+    "chapters/v2/00-introduction.md": true,
+    "chapters/v2/01-theoretical.md": true,
+    "chapters/v2/02-empirical.md": true,
+    "chapters/v2/03-conclusion.md": true,
+    "chapters/v2/04-bibliography.md": true,
+    "appendices/v2/01-comparison.md": true,
+    "appendices/v2/02-interpretation.md": true,
+    "chapters/v2/title-page.md": true,
+    "scripts/build_coursework_v2.py": true,
+    "output/coursework-v2.docx": true
+  },
+  "raw_data_bytes": 0,
+  "local_source_files": [],
+  "docx": {
+    "output/coursework.docx": {
+      "sha256": "79d6c6f68533cda60b4894eaeabde0818182be9c0db993f3d54c6483dc7bc79d",
+      "zip_error": null,
+      "xml_valid": true,
+      "tables": 3,
+      "conclusion_paragraphs": 11,
+      "conclusion_first": "Сравнение исследований гендерной идентичности показало, как выбор психологической теории и задания для участника определяет смысл результата. Сопоставимость работ зависела от того, удавалось ли установить связь между понятием, способом измерения и выводом автора.",
+      "conclusion_last": "Перспективу представляет сопоставление работ, в которых у одних и тех же участников изучались и самоопределение, и профиль черт. Это позволило бы оценить связь двух показателей при известном составе выборки. Для расширения обзора потребуется проверить психометрические свойства конкретных версий методик и включить исследования других возрастных групп.",
+      "last_body_paragraph": "Расчёт проверяет только согласованность частот с итогом",
+      "page_size": {
+        "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w": "11906",
+        "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}h": "16838"
+      },
+      "margins": {
+        "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}top": "1134",
+        "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}right": "567",
+        "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}bottom": "1134",
+        "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}left": "1701",
+        "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}header": "567",
+        "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}footer": "567",
+        "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}gutter": "0"
+      },
+      "new_visual_check": false
+    },
+    "output/coursework-v2.docx": {
+      "sha256": "32fed8d31e6cd9ebcd7561858ff7ff73088a2eed5acf0ac195b40bd6ea1f549c",
+      "zip_error": null,
+      "xml_valid": true,
+      "tables": 3,
+      "conclusion_paragraphs": 11,
+      "conclusion_first": "Гендерная идентичность была рассмотрена как психологическая проблема связи индивидуального самопонимания с социальными представлениями о мужском и женском. Сравнение научных публикаций позволило раскрыть, что именно исследователи узнают о человеке с помощью разных процедур и как эти результаты дополняют друг друга. Основной итог состоит в разграничении содержания социальных образов, профиля черт и характера самоопределения.",
+      "conclusion_last": "Дальнейшее исследование может быть направлено на сопоставление работ с совместным изучением социальных образов, профиля черт и личного осмысления принадлежности. Для выводов о развитии необходимы повторные измерения, а для расширения границ анализа — другие группы и проверенные версии методик. Полученные результаты создают основание для такого продолжения: они показывают, какие стороны темы следует различать и какие сведения нужны для их содержательного объединения.",
+      "last_body_paragraph": "Общее основание сравнения — связь социальных представлений с индивидуальным опытом. Для объединения в одном числовом показателе потребовалось бы установить эквивалентность измерений. Содержательное сопоставление сохраняет различия между процедурами и позволяет объяснить, какую сторону темы раскрывает каждая из них.",
+      "page_size": {
+        "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w": "11906",
+        "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}h": "16838"
+      },
+      "margins": {
+        "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}top": "1134",
+        "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}right": "567",
+        "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}bottom": "1134",
+        "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}left": "1701",
+        "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}header": "567",
+        "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}footer": "567",
+        "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}gutter": "0"
+      },
+      "new_visual_check": false
+    }
+  },
+  "methodology_regeneration": {
+    "10-section.md": true,
+    "08-section.md": true,
+    "00-title.md": true,
+    "03-section.md": true,
+    "09-section.md": true,
+    "06-section.md": true,
+    "appendix-1.md": true,
+    "15-section.md": true,
+    "11-section.md": true,
+    "13-section.md": true,
+    "appendix-4.md": true,
+    "14-section.md": true,
+    "README.md": true,
+    "01-section.md": true,
+    "appendix-3.md": true,
+    "17-section.md": true,
+    "appendix-2.1.md": true,
+    "12-section.md": true,
+    "07-section.md": true,
+    "18-section.md": true,
+    "05-section.md": true,
+    "02-section.md": true,
+    "appendix-2.md": true,
+    "04-section.md": true,
+    "16-section.md": true
+  },
+  "xlsx": {
+    "sheets": [
+      "Публикации",
+      "Исследования",
+      "Связи",
+      "Извлечения",
+      "Сверка",
+      "Сводки"
+    ],
+    "formula_count": 44,
+    "formulas": [
+      {
+        "sheet": "Исследования",
+        "cell": "G5",
+        "formula": "SUM(Сверка!B7:C7)",
+        "cached": 42.0,
+        "recomputed": 42.0,
+        "matches": true
+      },
+      {
+        "sheet": "Сверка",
+        "cell": "G2",
+        "formula": "SUM(B2:E2)",
+        "cached": 105.0,
+        "recomputed": 105.0,
+        "matches": true
+      },
+      {
+        "sheet": "Сверка",
+        "cell": "H2",
+        "formula": "ROUND(G2-F2,2)",
+        "cached": 5.0,
+        "recomputed": 5.0,
+        "matches": true
+      },
+      {
+        "sheet": "Сверка",
+        "cell": "G3",
+        "formula": "SUM(B3:E3)",
+        "cached": 100.0,
+        "recomputed": 100.0,
+        "matches": true
+      },
+      {
+        "sheet": "Сверка",
+        "cell": "H3",
+        "formula": "ROUND(G3-F3,2)",
+        "cached": 0.0,
+        "recomputed": 0.0,
+        "matches": true
+      },
+      {
+        "sheet": "Сверка",
+        "cell": "G4",
+        "formula": "SUM(B4:E4)",
+        "cached": 199.0,
+        "recomputed": 199.0,
+        "matches": true
+      },
+      {
+        "sheet": "Сверка",
+        "cell": "H4",
+        "formula": "ROUND(G4-F4,2)",
+        "cached": -3.0,
+        "recomputed": -3.0,
+        "matches": true
+      },
+      {
+        "sheet": "Сверка",
+        "cell": "G5",
+        "formula": "SUM(B5:E5)",
+        "cached": 184.0,
+        "recomputed": 184.0,
+        "matches": true
+      },
+      {
+        "sheet": "Сверка",
+        "cell": "H5",
+        "formula": "ROUND(G5-F5,2)",
+        "cached": 0.0,
+        "recomputed": 0.0,
+        "matches": true
+      },
+      {
+        "sheet": "Сводки",
+        "cell": "B2",
+        "formula": "COUNTA(Публикации!A2:A6)",
+        "cached": 5.0,
+        "recomputed": 5,
+        "matches": true
+      },
+      {
+        "sheet": "Сводки",
+        "cell": "B3",
+        "formula": "COUNTA(Исследования!A2:A5)",
+        "cached": 4.0,
+        "recomputed": 4,
+        "matches": true
+      },
+      {
+        "sheet": "Сводки",
+        "cell": "B4",
+        "formula": "COUNTIF(Публикации!C2:C6,A4)",
+        "cached": 1.0,
+        "recomputed": 1,
+        "matches": true
+      },
+      {
+        "sheet": "Сводки",
+        "cell": "C4",
+        "formula": "B2",
+        "cached": 5.0,
+        "recomputed": 5,
+        "matches": true
+      },
+      {
+        "sheet": "Сводки",
+        "cell": "D4",
+        "formula": "100*B4/C4",
+        "cached": 20.0,
+        "recomputed": 20.0,
+        "matches": true
+      },
+      {
+        "sheet": "Сводки",
+        "cell": "B5",
+        "formula": "COUNTIF(Публикации!C2:C6,A5)",
+        "cached": 2.0,
+        "recomputed": 2,
+        "matches": true
+      },
+      {
+        "sheet": "Сводки",
+        "cell": "C5",
+        "formula": "B2",
+        "cached": 5.0,
+        "recomputed": 5,
+        "matches": true
+      },
+      {
+        "sheet": "Сводки",
+        "cell": "D5",
+        "formula": "100*B5/C5",
+        "cached": 40.0,
+        "recomputed": 40.0,
+        "matches": true
+      },
+      {
+        "sheet": "Сводки",
+        "cell": "B6",
+        "formula": "COUNTIF(Публикации!C2:C6,A6)",
+        "cached": 1.0,
+        "recomputed": 1,
+        "matches": true
+      },
+      {
+        "sheet": "Сводки",
+        "cell": "C6",
+        "formula": "B2",
+        "cached": 5.0,
+        "recomputed": 5,
+        "matches": true
+      },
+      {
+        "sheet": "Сводки",
+        "cell": "D6",
+        "formula": "100*B6/C6",
+        "cached": 20.0,
+        "recomputed": 20.0,
+        "matches": true
+      },
+      {
+        "sheet": "Сводки",
+        "cell": "B7",
+        "formula": "COUNTIF(Публикации!C2:C6,A7)",
+        "cached": 1.0,
+        "recomputed": 1,
+        "matches": true
+      },
+      {
+        "sheet": "Сводки",
+        "cell": "C7",
+        "formula": "B2",
+        "cached": 5.0,
+        "recomputed": 5,
+        "matches": true
+      },
+      {
+        "sheet": "Сводки",
+        "cell": "D7",
+        "formula": "100*B7/C7",
+        "cached": 20.0,
+        "recomputed": 20.0,
+        "matches": true
+      },
+      {
+        "sheet": "Сводки",
+        "cell": "B8",
+        "formula": "COUNTIF(Публикации!D2:D6,\"Студенты\")",
+        "cached": 3.0,
+        "recomputed": 3,
+        "matches": true
+      },
+      {
+        "sheet": "Сводки",
+        "cell": "C8",
+        "formula": "B2",
+        "cached": 5.0,
+        "recomputed": 5,
+        "matches": true
+      },
+      {
+        "sheet": "Сводки",
+        "cell": "D8",
+        "formula": "100*B8/C8",
+        "cached": 60.0,
+        "recomputed": 60.0,
+        "matches": true
+      },
+      {
+        "sheet": "Сводки",
+        "cell": "B9",
+        "formula": "COUNTIF(Публикации!D2:D6,\"Подростки\")",
+        "cached": 2.0,
+        "recomputed": 2,
+        "matches": true
+      },
+      {
+        "sheet": "Сводки",
+        "cell": "C9",
+        "formula": "B2",
+        "cached": 5.0,
+        "recomputed": 5,
+        "matches": true
+      },
+      {
+        "sheet": "Сводки",
+        "cell": "D9",
+        "formula": "100*B9/C9",
+        "cached": 40.0,
+        "recomputed": 40.0,
+        "matches": true
+      },
+      {
+        "sheet": "Сводки",
+        "cell": "B10",
+        "formula": "COUNTIF(Исследования!B2:B5,\"Студенты\")",
+        "cached": 2.0,
+        "recomputed": 2,
+        "matches": true
+      },
+      {
+        "sheet": "Сводки",
+        "cell": "C10",
+        "formula": "B3",
+        "cached": 4.0,
+        "recomputed": 4,
+        "matches": true
+      },
+      {
+        "sheet": "Сводки",
+        "cell": "D10",
+        "formula": "100*B10/C10",
+        "cached": 50.0,
+        "recomputed": 50.0,
+        "matches": true
+      },
+      {
+        "sheet": "Сводки",
+        "cell": "B11",
+        "formula": "COUNTIF(Исследования!B2:B5,\"Подростки\")",
+        "cached": 2.0,
+        "recomputed": 2,
+        "matches": true
+      },
+      {
+        "sheet": "Сводки",
+        "cell": "C11",
+        "formula": "B3",
+        "cached": 4.0,
+        "recomputed": 4,
+        "matches": true
+      },
+      {
+        "sheet": "Сводки",
+        "cell": "D11",
+        "formula": "100*B11/C11",
+        "cached": 50.0,
+        "recomputed": 50.0,
+        "matches": true
+      },
+      {
+        "sheet": "Сводки",
+        "cell": "B12",
+        "formula": "COUNTIF(Исследования!E2:E5,\"Не указано*\")",
+        "cached": 1.0,
+        "recomputed": 1,
+        "matches": true
+      },
+      {
+        "sheet": "Сводки",
+        "cell": "C12",
+        "formula": "B3",
+        "cached": 4.0,
+        "recomputed": 4,
+        "matches": true
+      },
+      {
+        "sheet": "Сводки",
+        "cell": "D12",
+        "formula": "100*B12/C12",
+        "cached": 25.0,
+        "recomputed": 25.0,
+        "matches": true
+      },
+      {
+        "sheet": "Сводки",
+        "cell": "B13",
+        "formula": "COUNTIF(Исследования!F2:F5,\"Не указано*\")",
+        "cached": 3.0,
+        "recomputed": 3,
+        "matches": true
+      },
+      {
+        "sheet": "Сводки",
+        "cell": "C13",
+        "formula": "B3",
+        "cached": 4.0,
+        "recomputed": 4,
+        "matches": true
+      },
+      {
+        "sheet": "Сводки",
+        "cell": "D13",
+        "formula": "100*B13/C13",
+        "cached": 75.0,
+        "recomputed": 75.0,
+        "matches": true
+      },
+      {
+        "sheet": "Сводки",
+        "cell": "B14",
+        "formula": "COUNTIF(Исследования!H2:H5,\"Не приведён\")",
+        "cached": 4.0,
+        "recomputed": 4,
+        "matches": true
+      },
+      {
+        "sheet": "Сводки",
+        "cell": "C14",
+        "formula": "B3",
+        "cached": 4.0,
+        "recomputed": 4,
+        "matches": true
+      },
+      {
+        "sheet": "Сводки",
+        "cell": "D14",
+        "formula": "100*B14/C14",
+        "cached": 100.0,
+        "recomputed": 100.0,
+        "matches": true
+      }
+    ],
+    "all_formulas_match": true,
+    "hyperlink_count": 5
+  },
+  "corpus": {
+    "publications": 5,
+    "series": 4,
+    "student_publications_percent": 60.0,
+    "adolescent_publications_percent": 40.0,
+    "stepanova_male_sum": 105.0,
+    "kochetova_girls_sum": 199.0
+  }
+}
