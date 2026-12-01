@@ -1,0 +1,2 @@
+# Внешний HTML-снимок сохраняется побайтно, включая пробелы издателя.
+sources/fulltexts/SRC-004.html -whitespace

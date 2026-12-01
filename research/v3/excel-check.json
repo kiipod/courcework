@@ -1,0 +1,205 @@
+{
+    "formulas":  [
+                     {
+                         "sheet":  "Series",
+                         "formula":  "=COUNTIF(Corpus!C2:C8,A2)",
+                         "value":  1,
+                         "address":  "C2"
+                     },
+                     {
+                         "sheet":  "Series",
+                         "formula":  "=COUNTIF(Corpus!C2:C8,A3)",
+                         "value":  2,
+                         "address":  "C3"
+                     },
+                     {
+                         "sheet":  "Series",
+                         "formula":  "=COUNTIF(Corpus!C2:C8,A4)",
+                         "value":  1,
+                         "address":  "C4"
+                     },
+                     {
+                         "sheet":  "Series",
+                         "formula":  "=COUNTIF(Corpus!C2:C8,A5)",
+                         "value":  1,
+                         "address":  "C5"
+                     },
+                     {
+                         "sheet":  "Series",
+                         "formula":  "=COUNTIF(Corpus!C2:C8,A6)",
+                         "value":  1,
+                         "address":  "C6"
+                     },
+                     {
+                         "sheet":  "Series",
+                         "formula":  "=COUNTIF(Corpus!C2:C8,A7)",
+                         "value":  1,
+                         "address":  "C7"
+                     },
+                     {
+                         "sheet":  "Stats",
+                         "formula":  "=COUNTA(Corpus!A2:A8)",
+                         "value":  7,
+                         "address":  "B2"
+                     },
+                     {
+                         "sheet":  "Stats",
+                         "formula":  "=COUNTA(Series!A2:A7)",
+                         "value":  6,
+                         "address":  "B3"
+                     },
+                     {
+                         "sheet":  "Stats",
+                         "formula":  "=COUNTIF(Corpus!D2:D8,\"Основная\")",
+                         "value":  4,
+                         "address":  "B4"
+                     },
+                     {
+                         "sheet":  "Stats",
+                         "formula":  "=B4/$B$2",
+                         "value":  0.5714285714285714,
+                         "address":  "C4"
+                     },
+                     {
+                         "sheet":  "Stats",
+                         "formula":  "=COUNTIF(Corpus!D2:D8,\"Дополнительная\")",
+                         "value":  3,
+                         "address":  "B5"
+                     },
+                     {
+                         "sheet":  "Stats",
+                         "formula":  "=B5/$B$2",
+                         "value":  0.42857142857142855,
+                         "address":  "C5"
+                     },
+                     {
+                         "sheet":  "Stats",
+                         "formula":  "=COUNTIF(Series!B2:B7,\"Основная\")",
+                         "value":  3,
+                         "address":  "B6"
+                     },
+                     {
+                         "sheet":  "Stats",
+                         "formula":  "=B6/$B$3",
+                         "value":  0.5,
+                         "address":  "C6"
+                     },
+                     {
+                         "sheet":  "Stats",
+                         "formula":  "=COUNTIF(Series!B2:B7,\"Дополнительная\")",
+                         "value":  3,
+                         "address":  "B7"
+                     },
+                     {
+                         "sheet":  "Stats",
+                         "formula":  "=B7/$B$3",
+                         "value":  0.5,
+                         "address":  "C7"
+                     },
+                     {
+                         "sheet":  "Stats",
+                         "formula":  "=COUNTIF(Corpus!B2:B8,A11)",
+                         "value":  1,
+                         "address":  "B11"
+                     },
+                     {
+                         "sheet":  "Stats",
+                         "formula":  "=B11/$B$2",
+                         "value":  0.14285714285714285,
+                         "address":  "C11"
+                     },
+                     {
+                         "sheet":  "Stats",
+                         "formula":  "=COUNTIF(Corpus!B2:B8,A12)",
+                         "value":  1,
+                         "address":  "B12"
+                     },
+                     {
+                         "sheet":  "Stats",
+                         "formula":  "=B12/$B$2",
+                         "value":  0.14285714285714285,
+                         "address":  "C12"
+                     },
+                     {
+                         "sheet":  "Stats",
+                         "formula":  "=COUNTIF(Corpus!B2:B8,A13)",
+                         "value":  2,
+                         "address":  "B13"
+                     },
+                     {
+                         "sheet":  "Stats",
+                         "formula":  "=B13/$B$2",
+                         "value":  0.2857142857142857,
+                         "address":  "C13"
+                     },
+                     {
+                         "sheet":  "Stats",
+                         "formula":  "=COUNTIF(Corpus!B2:B8,A14)",
+                         "value":  1,
+                         "address":  "B14"
+                     },
+                     {
+                         "sheet":  "Stats",
+                         "formula":  "=B14/$B$2",
+                         "value":  0.14285714285714285,
+                         "address":  "C14"
+                     },
+                     {
+                         "sheet":  "Stats",
+                         "formula":  "=COUNTIF(Corpus!B2:B8,A15)",
+                         "value":  1,
+                         "address":  "B15"
+                     },
+                     {
+                         "sheet":  "Stats",
+                         "formula":  "=B15/$B$2",
+                         "value":  0.14285714285714285,
+                         "address":  "C15"
+                     },
+                     {
+                         "sheet":  "Stats",
+                         "formula":  "=COUNTIF(Corpus!B2:B8,A16)",
+                         "value":  1,
+                         "address":  "B16"
+                     },
+                     {
+                         "sheet":  "Stats",
+                         "formula":  "=B16/$B$2",
+                         "value":  0.14285714285714285,
+                         "address":  "C16"
+                     },
+                     {
+                         "sheet":  "Stats",
+                         "formula":  "=SUM(B11:B16)",
+                         "value":  7,
+                         "address":  "B17"
+                     },
+                     {
+                         "sheet":  "Stats",
+                         "formula":  "=SUM(C11:C16)",
+                         "value":  0.99999999999999978,
+                         "address":  "C17"
+                     },
+                     {
+                         "sheet":  "Checks",
+                         "formula":  "=SUM(B2:E2)",
+                         "value":  105.00000000000001,
+                         "address":  "K2"
+                     },
+                     {
+                         "sheet":  "Checks",
+                         "formula":  "=SUM(B3:J3)",
+                         "value":  130.9,
+                         "address":  "K3"
+                     },
+                     {
+                         "sheet":  "Checks",
+                         "formula":  "=SUM(B4:E4)",
+                         "value":  136,
+                         "address":  "K4"
+                     }
+                 ],
+    "sheets":  6,
+    "note":  "Temporary read-only copy; calculated values, not independent source validation",
+    "excel":  "16.0"
+}

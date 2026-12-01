@@ -1,0 +1,44 @@
+[
+  {
+    "path": "sources/fulltexts/SRC-004.html",
+    "bytes": 90136,
+    "sha256": "ae0de6a8921ace7a1e927837c2b23a09d557389c1ef93e39deac27ef5bfcc70b",
+    "checked": "2026-12-01",
+    "rf_access": "не подтверждена"
+  },
+  {
+    "path": "sources/fulltexts/SRC-010.pdf",
+    "bytes": 1922965,
+    "sha256": "b659681c953872a059579d5e3cd1d7bb420ade5457cc1ffeba8f1af8418a69a9",
+    "checked": "2026-12-01",
+    "rf_access": "не подтверждена"
+  },
+  {
+    "path": "sources/fulltexts/SRC-011.pdf",
+    "bytes": 159933,
+    "sha256": "a8540113b0df45b42a4267b049b0edc94d43031ba275d62529c8022442b83a3c",
+    "checked": "2026-12-01",
+    "rf_access": "не подтверждена"
+  },
+  {
+    "path": "sources/fulltexts/SRC-012.pdf",
+    "bytes": 121028,
+    "sha256": "d68498ee33421c596f19a02aa3b6f356b42d4145b799774ba230fac82717521c",
+    "checked": "2026-12-01",
+    "rf_access": "не подтверждена"
+  },
+  {
+    "path": "sources/fulltexts/SRC-013.pdf",
+    "bytes": 417536,
+    "sha256": "da92160c8676aad6eff9e5c70983cf8ae3334883a416e395bbe73e908fb7f662",
+    "checked": "2026-12-01",
+    "rf_access": "не подтверждена"
+  },
+  {
+    "path": "sources/fulltexts/SRC-014.pdf",
+    "bytes": 215414,
+    "sha256": "a1a4a96c7f82e3743681f5ef14d11e4b84b2c97e4f294b6fd78da29d3170e2e3",
+    "checked": "2026-12-01",
+    "rf_access": "не подтверждена"
+  }
+]
