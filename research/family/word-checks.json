@@ -1,0 +1,144 @@
+{
+    "toc_start":  2,
+    "analytical_pages":  11,
+    "conclusion_pages":  3,
+    "tables":  [
+                   {
+                       "end":  16,
+                       "rows":  5,
+                       "start":  16
+                   },
+                   {
+                       "end":  31,
+                       "rows":  5,
+                       "start":  31
+                   },
+                   {
+                       "end":  32,
+                       "rows":  5,
+                       "start":  32
+                   },
+                   {
+                       "end":  33,
+                       "rows":  5,
+                       "start":  33
+                   },
+                   {
+                       "end":  34,
+                       "rows":  5,
+                       "start":  34
+                   },
+                   {
+                       "end":  35,
+                       "rows":  5,
+                       "start":  35
+                   },
+                   {
+                       "end":  36,
+                       "rows":  5,
+                       "start":  36
+                   }
+               ],
+    "analytical_share_main":  42.307692307692307,
+    "headings":  [
+                     {
+                         "page":  3,
+                         "text":  "АННОТАЦИЯ",
+                         "start":  1748
+                     },
+                     {
+                         "page":  4,
+                         "text":  "ВВЕДЕНИЕ",
+                         "start":  2854
+                     },
+                     {
+                         "page":  7,
+                         "text":  "1. СЕМЕЙНЫЕ ОТНОШЕНИЯ И ТРУДНОСТИ СОВМЕСТНОЙ ЖИЗНИ",
+                         "start":  7597
+                     },
+                     {
+                         "page":  7,
+                         "text":  "1.1. Семейные отношения как предмет психологического исследования",
+                         "start":  7648
+                     },
+                     {
+                         "page":  10,
+                         "text":  "1.2. Основные проблемы отношений между супругами",
+                         "start":  13621
+                     },
+                     {
+                         "page":  13,
+                         "text":  "1.3. Общение супругов и удовлетворённость семейной жизнью",
+                         "start":  18734
+                     },
+                     {
+                         "page":  16,
+                         "text":  "2. СРАВНЕНИЕ ИССЛЕДОВАНИЙ СЕМЕЙНЫХ ОТНОШЕНИЙ",
+                         "start":  23981
+                     },
+                     {
+                         "page":  16,
+                         "text":  "2.1. Выбор статей и описание изученного материала",
+                         "start":  24026
+                     },
+                     {
+                         "page":  18,
+                         "text":  "2.2. Результаты исследований семейных проблем",
+                         "start":  28271
+                     },
+                     {
+                         "page":  23,
+                         "text":  "2.3. Обсуждение результатов и выводы",
+                         "start":  36463
+                     },
+                     {
+                         "page":  27,
+                         "text":  "ЗАКЛЮЧЕНИЕ",
+                         "start":  43828
+                     },
+                     {
+                         "page":  30,
+                         "text":  "СПИСОК ИСПОЛЬЗОВАННЫХ ИСТОЧНИКОВ",
+                         "start":  48505
+                     },
+                     {
+                         "page":  31,
+                         "text":  "ПРИЛОЖЕНИЕ 1. СВОДНАЯ ТАБЛИЦА ИССЛЕДОВАНИЙ СЕМЕЙНЫХ ОТНОШЕНИЙ",
+                         "start":  50124
+                     }
+                 ],
+    "first_line_indent_pt":  35.45,
+    "main_text_pages":  26,
+    "including_preliminary_pages":  29,
+    "font_size":  14,
+    "toc_end":  2,
+    "analytical_share_with_preliminary":  37.931034482758619,
+    "line_spacing_rule":  1,
+    "intro_preface":  {
+                          "found":  true,
+                          "end":  5,
+                          "characters":  2311,
+                          "start":  4
+                      },
+    "page_setup":  {
+                       "width_pt":  595.3,
+                       "right_pt":  28.35,
+                       "bottom_pt":  56.7,
+                       "height_pt":  841.9,
+                       "top_pt":  56.7,
+                       "left_pt":  85.05
+                   },
+    "analytical_share_chapters":  55,
+    "history":  {
+                    "start":  7,
+                    "end":  9,
+                    "end_found":  true,
+                    "start_found":  true
+                },
+    "line_spacing_pt":  18,
+    "introduction_pages":  3,
+    "word_version":  "16.0",
+    "chapters_pages":  20,
+    "font":  "Times New Roman",
+    "pages":  36
+}

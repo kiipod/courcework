@@ -1,0 +1,56 @@
+{
+  "checked_on": "2026-12-03",
+  "status": "release candidate; unresolved acceptance items",
+  "ooxml_valid": true,
+  "bibliography_count": 9,
+  "tables_single_page": true,
+  "toc_updated": true,
+  "prior_tracked_files_unchanged": 185,
+  "word_pages": 36,
+  "main_text_pages": 26,
+  "including_preliminary_pages": 29,
+  "analytical_share_main": 42.30769230769231,
+  "analytical_share_chapters": 55,
+  "sha256": {
+    "output/coursework-family.docx": "2cbc66604401906ab64a984d1880318ed709f2f74a4efea1733f0ed29ef22828",
+    "output/coursework-family.pdf": "4713a36c68c5ffd60a60b3e60ece765a55590f2b1cf7c0c9ed10fce6b1c13363",
+    "output/coursework-family-release.md": "d92301b9e6ba5c2234e161b1c1656115f2a1a9ed49c641a4776b51cde417f403",
+    "research/family/plagiarism-main-text.txt": "e7f93f07c08f9d17be62bbeba9e106ddee9e33e77d743f7726d22cbd77107e30"
+  },
+  "unresolved": [
+    "practical share denominator and threshold Q-05",
+    "title-page details",
+    "final bibliography and heading choices Q-01 to Q-04 and Q-08",
+    "Russian network access and student reading",
+    "verifiable plagiarism report >=90%"
+  ],
+  "font_substitution": {
+    "font": "Times New Roman",
+    "user_confirmed_on": "2026-12-03"
+  },
+  "visual_pages_reviewed": [
+    1,
+    2,
+    4,
+    6,
+    7,
+    9,
+    16,
+    26,
+    27,
+    29,
+    30,
+    31,
+    36
+  ],
+  "plagiarism_check": {
+    "service": "Plagiat.AI",
+    "date": "2026-12-03",
+    "page": "https://plagiat.ai/",
+    "request": "GET availability only; manuscript not sent",
+    "result": "curl connection timeout after 25 seconds; HTTP 000",
+    "metric": null,
+    "value": null,
+    "threshold_met": null
+  }
+}

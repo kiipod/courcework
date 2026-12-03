@@ -3,3 +3,8 @@ sources/fulltexts/SRC-004.html -whitespace
 # Preserve downloaded HTML evidence byte-for-byte, including original whitespace.
 sources/family/fulltexts/*.html -text -whitespace
 sources/family/fulltexts/*.pdf binary
+
+# Preserve the exact Word text export, including table delimiters and trailing tabs.
+research/family/plagiarism-main-text.txt -text -whitespace
+output/coursework-family.pdf binary
+research/family/word-checks.json text eol=lf
