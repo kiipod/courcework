@@ -1,0 +1,100 @@
+{
+  "publication_count": 6,
+  "described_study_count": 6,
+  "independence": "not established for all groups",
+  "unique_persons_total": null,
+  "publication_year_min": 2008,
+  "publication_year_max": 2024,
+  "by_year": [
+    {
+      "category": 2008,
+      "count": 1,
+      "denominator": 6,
+      "fraction": "1/6",
+      "percent": 16.7
+    },
+    {
+      "category": 2018,
+      "count": 1,
+      "denominator": 6,
+      "fraction": "1/6",
+      "percent": 16.7
+    },
+    {
+      "category": 2019,
+      "count": 1,
+      "denominator": 6,
+      "fraction": "1/6",
+      "percent": 16.7
+    },
+    {
+      "category": 2021,
+      "count": 1,
+      "denominator": 6,
+      "fraction": "1/6",
+      "percent": 16.7
+    },
+    {
+      "category": 2023,
+      "count": 1,
+      "denominator": 6,
+      "fraction": "1/6",
+      "percent": 16.7
+    },
+    {
+      "category": 2024,
+      "count": 1,
+      "denominator": 6,
+      "fraction": "1/6",
+      "percent": 16.7
+    }
+  ],
+  "by_participation": [
+    {
+      "category": "пары и отдельные участники",
+      "count": 1,
+      "denominator": 6,
+      "fraction": "1/6",
+      "percent": 16.7
+    },
+    {
+      "category": "полные пары",
+      "count": 4,
+      "denominator": 6,
+      "fraction": "4/6",
+      "percent": 66.7
+    },
+    {
+      "category": "состав пар не указан",
+      "count": 1,
+      "denominator": 6,
+      "fraction": "1/6",
+      "percent": 16.7
+    }
+  ],
+  "by_satisfaction_measure": [
+    {
+      "category": "aleshina",
+      "count": 1,
+      "denominator": 6,
+      "fraction": "1/6",
+      "percent": 16.7
+    },
+    {
+      "category": "six_questions",
+      "count": 1,
+      "denominator": 6,
+      "fraction": "1/6",
+      "percent": 16.7
+    },
+    {
+      "category": "stolin",
+      "count": 4,
+      "denominator": 6,
+      "fraction": "4/6",
+      "percent": 66.7
+    }
+  ],
+  "rounding_note": "Percentages rounded to one decimal; sums of rounded categories may differ from 100.",
+  "meaning": "Counts describe selected publications, not prevalence of family problems."
+}
