@@ -1,2 +1,5 @@
 # Внешний HTML-снимок сохраняется побайтно, включая пробелы издателя.
 sources/fulltexts/SRC-004.html -whitespace
+# Preserve downloaded HTML evidence byte-for-byte, including original whitespace.
+sources/family/fulltexts/*.html -text -whitespace
+sources/family/fulltexts/*.pdf binary
