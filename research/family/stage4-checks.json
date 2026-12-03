@@ -1,0 +1,28 @@
+{
+  "checked_on": "2026-12-03",
+  "scope": "arithmetic, source text anchors, file hashes, links; not scientific or Word acceptance",
+  "baseline_commit": "a403a263d18e107dafde28bc86c8aa17593074e1",
+  "publication_count": 6,
+  "described_study_count": 6,
+  "source_anchors_checked": 17,
+  "issue_anchors_checked": 7,
+  "source_hash_failures": [],
+  "source_reading_metadata_matches": true,
+  "protected_tracked_files": 167,
+  "unexpected_changes": [],
+  "local_links_checked": 197,
+  "broken_links": [],
+  "analytical_parts_present": 3,
+  "chapter_source_ids": [
+    "FAM-001",
+    "FAM-002",
+    "FAM-003",
+    "FAM-004",
+    "FAM-005",
+    "FAM-006"
+  ],
+  "unique_persons_total": null,
+  "new_participant_significance_tests": false,
+  "word_pagination_checked": false,
+  "russia_access_confirmed": false
+}
