@@ -1,0 +1,45 @@
+{
+  "status": "reading draft, not submission-ready",
+  "abstract_characters": 1097,
+  "word_counts": {
+    "abstract.md": 134,
+    "00-introduction.md": 720,
+    "01-01-family-relations.md": 802,
+    "01-02-family-difficulties.md": 694,
+    "01-03-communication-satisfaction.md": 705,
+    "02-01-materials.md": 572,
+    "02-02-findings.md": 1108,
+    "02-03-discussion.md": 952,
+    "03-conclusion.md": 782
+  },
+  "used_source_ids": [
+    "FAM-001",
+    "FAM-002",
+    "FAM-003",
+    "FAM-004",
+    "FAM-005",
+    "FAM-006",
+    "FAM-009",
+    "FAM-010",
+    "FAM-011"
+  ],
+  "bibliography_count": 9,
+  "chapter_parts": 6,
+  "introduction_and_conclusion_without_citations": true,
+  "source_sha256": {
+    "chapters/family/abstract.md": "92a08f80042b74be164ad1abf3508ddb28a655929c03f7cc8ab190070e30dd03",
+    "chapters/family/00-introduction.md": "91cdcd063f5958dcc41402a7da439219009b1e0f58c841270eafc43650dd6cf1",
+    "chapters/family/01-01-family-relations.md": "085457e68db63b5124fd196894f8b51af8e87bb9899081449db6e7358fde3509",
+    "chapters/family/01-02-family-difficulties.md": "421ec105efb9eb6e6cc46675914dfae45a8afe9331712d71801e9b8b8ba24490",
+    "chapters/family/01-03-communication-satisfaction.md": "d9e7c19bf664da791f80185e522945a3d6438462c0f9e5982e07ce24bb671f54",
+    "chapters/family/02-01-materials.md": "0d05ce6b88e560d8c152e4622c80c1a80fb2a199f2c2464fe90196f714649fa0",
+    "chapters/family/02-02-findings.md": "b6858bda005c55a228dc333821d14ac777d0cb7753593990cbc83f0d414b0fa2",
+    "chapters/family/02-03-discussion.md": "9ef35dc9c05dd62736d2d8ae80fdd41e55c42ea2bdf170a206d8860b4d19ea49",
+    "chapters/family/03-conclusion.md": "4fb518d9c59090d1a0165c6e9135871052176ed4ef72c9ab2bd6498f1f52950e"
+  },
+  "output_sha256": "fe168cab8b9ebefc1eded9e47bd7c66594845610efed15e41c3d99012422b46a",
+  "word_pagination_checked": false,
+  "plagiarism_checked": false,
+  "student_readability_confirmed": false,
+  "russia_access_confirmed": false
+}
