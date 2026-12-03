@@ -1,0 +1,145 @@
+[
+  {
+    "file": "sources/family/fulltexts/FAM-001.html",
+    "url": "https://psyjournals.ru/journals/pse/archive/2008_n5/19645",
+    "checked_on": "2026-12-03",
+    "russia_access": "not_confirmed",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "final_url": "https://psyjournals.ru/journals/pse/archive/2008_n5/19645",
+    "bytes": 80321,
+    "sha256": "4d6a10c0375e66e92ba992294324d55adf88e0b6a4590362d0559aef0fe00f2c",
+    "saved": true
+  },
+  {
+    "file": "sources/family/fulltexts/FAM-002.pdf",
+    "url": "https://vestnik43.ru/assets/mgr/docs/%D0%92%D1%8F%D1%82%D0%93%D0%A3%202018/%D0%92%D1%8F%D1%82%D0%93%D0%A3%201_2018/Rosina-n.-l.-kozlovskih-o.-s.pdf",
+    "checked_on": "2026-12-03",
+    "russia_access": "not_confirmed",
+    "status": 200,
+    "content_type": "application/pdf",
+    "final_url": "https://vestnik43.ru/assets/mgr/docs/%D0%92%D1%8F%D1%82%D0%93%D0%A3%202018/%D0%92%D1%8F%D1%82%D0%93%D0%A3%201_2018/Rosina-n.-l.-kozlovskih-o.-s.pdf",
+    "bytes": 361246,
+    "sha256": "359bab1577d0bbc020228303ac87a3a93bf867acf6f622462af1778af0de100e",
+    "saved": true
+  },
+  {
+    "file": "sources/family/fulltexts/FAM-003.html",
+    "url": "https://psyjournals.ru/journals/sps/archive/2021_n1/Kozhukhar",
+    "checked_on": "2026-12-03",
+    "russia_access": "not_confirmed",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "final_url": "https://psyjournals.ru/journals/sps/archive/2021_n1/Kozhukhar",
+    "bytes": 233734,
+    "sha256": "0d994bfa96b753aa1d779e9919c618f25f9cc8c62265e002e7e40b01871a5c21",
+    "saved": true
+  },
+  {
+    "file": "sources/family/fulltexts/FAM-004.pdf",
+    "url": "https://psyjournals.ru/journals/vspu_psychology/archive/2024_n1/vspu_psychology_2024_n1_Troshikhina.pdf",
+    "checked_on": "2026-12-03",
+    "russia_access": "not_confirmed",
+    "status": 200,
+    "content_type": "application/pdf",
+    "final_url": "https://psyjournals.ru/journals/vspu_psychology/archive/2024_n1/vspu_psychology_2024_n1_Troshikhina.pdf",
+    "bytes": 825460,
+    "sha256": "f169a3d8907aa6e7b294c1a5f114ce057c8e3b578b2f9f6882d25c4ae5cd34dd",
+    "saved": true
+  },
+  {
+    "file": "sources/family/fulltexts/FAM-005.pdf",
+    "url": "https://mir-nauki.com/PDF/14PSMN319.pdf",
+    "checked_on": "2026-12-03",
+    "russia_access": "not_confirmed",
+    "status": 200,
+    "content_type": "application/pdf",
+    "final_url": "https://mir-nauki.com/PDF/14PSMN319.pdf",
+    "bytes": 346454,
+    "sha256": "8417841cb72e804d2ad119747276bd43f48be713a455d29cb7b352075b907c2d",
+    "saved": true
+  },
+  {
+    "file": "sources/family/fulltexts/FAM-006.html",
+    "url": "https://na-journal.ru/2-2023-psihologiya/4417-rolevye-predstavleniya-suprugov-i-ih-udovletvoryonnost-brakom",
+    "checked_on": "2026-12-03",
+    "russia_access": "not_confirmed",
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "final_url": "https://na-journal.ru/2-2023-psihologiya/4417-rolevye-predstavleniya-suprugov-i-ih-udovletvoryonnost-brakom",
+    "bytes": 40395,
+    "sha256": "6b38d6d377ab5c7816af338702497bf2ead563c2690d373f36a37c6d1083bafe",
+    "saved": true
+  },
+  {
+    "file": "sources/family/fulltexts/FAM-007.pdf",
+    "url": "https://journalsr.kubsu.ru/article/download/332/548/1080",
+    "checked_on": "2026-12-03",
+    "russia_access": "not_confirmed",
+    "status": 200,
+    "content_type": "application/pdf",
+    "final_url": "https://journalsr.kubsu.ru/article/download/332/548/1080",
+    "bytes": 532380,
+    "sha256": "39a354a229e8ede321a0427cd717e81cdf5827f002521355daba13c8e564b066",
+    "saved": true
+  },
+  {
+    "file": "sources/family/fulltexts/FAM-008.pdf",
+    "url": "https://old.sgu.ru/sites/default/files/textdocsfiles/2015/10/22/psihologiya_semeynyh_otnoshen_i_osnovy_sem_konsultkarabanova_o.a2.pdf",
+    "checked_on": "2026-12-03",
+    "russia_access": "not_confirmed",
+    "saved": false,
+    "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "file": "sources/family/fulltexts/FAM-009.pdf",
+    "url": "https://psyjournals.ru/journals/cpp/archive/2002_n1/cpp_2002_n1_771.pdf",
+    "checked_on": "2026-12-03",
+    "russia_access": "not_confirmed",
+    "status": 200,
+    "content_type": "application/pdf",
+    "final_url": "https://psyjournals.ru/journals/cpp/archive/2002_n1/cpp_2002_n1_771.pdf",
+    "bytes": 337893,
+    "sha256": "46bd2a7d358180dc1b81cf50ee5ec02127858a3a7756fc8c6eb8b8b6cc317f2d",
+    "saved": true
+  },
+  {
+    "file": "sources/family/fulltexts/FAM-008.pdf",
+    "url": "https://library.shsu.am/wp-content/uploads/2019/02/karabanov.pdf",
+    "checked_on": "2026-12-03",
+    "russia_access": "not_confirmed",
+    "saved": false,
+    "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "file": "sources/family/fulltexts/FAM-010.html",
+    "url": "https://voppsy.ru/issues/1985/855/855110.htm",
+    "checked_on": "2026-12-03",
+    "russia_access": "not_confirmed",
+    "status": 200,
+    "content_type": "text/html; charset=windows-1251",
+    "final_url": "https://voppsy.ru/issues/1985/855/855110.htm",
+    "saved": true,
+    "bytes": 41089,
+    "sha256": "825e67d7e4f238e8867902bb295da43363a235ab8da27f1a709b1d1fd41fbe5e"
+  },
+  {
+    "file": "sources/family/fulltexts/FAM-011.html",
+    "url": "https://systempsychology.ru/journal/2022_42/809-medvedeva-e-a-danilova-yu-n-sistemno-istoricheskaya-retrospektiva-kategorii-semya-v-sociologii-i-psihologii.html",
+    "checked_on": "2026-12-03",
+    "russia_access": "not_confirmed",
+    "saved": true,
+    "bytes": 34204,
+    "sha256": "f70ae0fc51140e1979f8412855bb2d9ba39281a5556630cdd05f9effec7bd7ed"
+  },
+  {
+    "file": "sources/family/fulltexts/FAM-011.pdf",
+    "url": "https://systempsychology.ru/J-rus/Vol42/T42Ar5.pdf",
+    "checked_on": "2026-12-03",
+    "russia_access": "not_confirmed",
+    "saved": true,
+    "bytes": 325669,
+    "sha256": "862298327cd751f233c661f08cee8ec669b42438f9f21c31fc080b96faa7b84f",
+    "pages": 11
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "checked_on": "2026-12-03",
+  "branch": "plan/03-family-literature-theory",
+  "scope": "local integrity, links and identifiers; not scientific acceptance or Word pagination",
+  "local_links_checked": 155,
+  "broken_local_links": [],
+  "saved_original_files": 11,
+  "source_ids_with_saved_originals": 10,
+  "failed_download_attempts": 2,
+  "hash_mismatches": [],
+  "chapter_source_ids": [
+    "FAM-001",
+    "FAM-002",
+    "FAM-003",
+    "FAM-004",
+    "FAM-005",
+    "FAM-006",
+    "FAM-009",
+    "FAM-010",
+    "FAM-011"
+  ],
+  "unregistered_chapter_source_ids": [],
+  "reading_table_records": 7,
+  "protected_tracked_files": 140,
+  "unexpected_changes": [],
+  "russia_access_confirmed": false,
+  "student_readability_confirmed": false,
+  "word_pagination_checked": false
+}
